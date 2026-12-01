@@ -14,6 +14,7 @@ import { getDistrictMarket } from "@/lib/data/rental-market";
 import { DistrictMarketPanel } from "@/components/insights/district-market";
 import { BreadcrumbJsonLd } from "@/components/seo/breadcrumb-json-ld";
 import { getSiteUrl } from "@/lib/site-url";
+import { RentFirst } from "@/components/districts/rent-first";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -164,6 +165,8 @@ export default async function RussianDistrictPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <RentFirst locale="ru" slug={d.slug} name={name} />
 
       <section className="container-prose py-14 md:py-20">
         <p className="text-[0.8125rem] font-medium uppercase tracking-eyebrow text-brass-500">Другие районы</p>
