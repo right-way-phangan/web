@@ -587,6 +587,16 @@ export const FAQ_ITEMS: FaqItem[] = [
       "We refer to trusted partners for management, construction, and design when clients need them. Our referrals are based on years of working with these firms — no kickbacks, just genuine recommendations. We're transparent about who we refer to and why.",
     ],
   },
+  {
+    id: "q31",
+    category: "phangan",
+    question: "Where can I rent a house on Koh Phangan before buying?",
+    answer: [
+      "Renting for a few months first is a good idea: you see the district in rainy and dry season, check the road, the noise and the neighbours, and buy with confidence.",
+      "Right Way does not do rentals. For monthly rentals we recommend [SabaiStay](https://sabaistay.com/?utm_source=rightwaygroup.co&utm_medium=referral&utm_campaign=faq): listings from Facebook groups and Telegram channels gathered in one place, filtered by district, price and bedrooms.",
+      "When you are ready to buy — [write to us](/contact), and we will show what is available in the district you liked.",
+    ],
+  },
 ];
 
 /**
