@@ -16,6 +16,7 @@ import { getSiteUrl } from "@/lib/site-url";
 import { Reveal } from "@/components/sections/reveal";
 import { Appear } from "@/components/motion/appear";
 import { SectionEyebrow } from "@/components/sections/section-eyebrow";
+import { RentFirst } from "@/components/districts/rent-first";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -196,6 +197,8 @@ export default async function DistrictPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <RentFirst locale="en" slug={d.slug} name={name} />
 
       <section className="container-prose py-14 md:py-20">
         <SectionEyebrow>More districts</SectionEyebrow>

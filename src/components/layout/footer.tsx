@@ -12,6 +12,7 @@ import {
 } from "@/lib/site-config";
 import { getChromeDict } from "@/lib/i18n/dictionaries";
 import { L, localeFromPath, localePath } from "@/lib/i18n/locale-path";
+import { appendUtm } from "@/lib/analytics/utm";
 
 const currentYear = new Date().getFullYear();
 
@@ -39,6 +40,17 @@ export function Footer() {
   const creditsLabel = L(locale, { en: "Photo credits", ru: "Кредиты фото", th: "เครดิตภาพ" });
   const privacyHref = localePath(locale, "/privacy") as Route;
   const privacyLabel = L(locale, { en: "Privacy", ru: "Конфиденциальность", th: "ความเป็นส่วนตัว" });
+  // Аренду RW не ведёт — отправляем на SabaiStay (отдельный продукт). nofollow: сквозная ссылка.
+  const rentalsHref = appendUtm("https://sabaistay.com/", {
+    source: "rightwaygroup.co",
+    medium: "referral",
+    campaign: "footer",
+  });
+  const rentalsLabel = L(locale, {
+    en: "Monthly rentals — SabaiStay",
+    ru: "Аренда жилья — SabaiStay",
+    th: "เช่าที่พักรายเดือน — SabaiStay",
+  });
 
   // The homepage ends on the full-bleed IslandCta band; let the footer sit flush
   // against it. Other pages close on light content and get a thin breath — the
@@ -159,6 +171,14 @@ export function Footer() {
             >
               {creditsLabel}
             </Link>
+            <a
+              href={rentalsHref}
+              target="_blank"
+              rel="noopener nofollow"
+              className="hover:text-brass-500 transition-colors"
+            >
+              {rentalsLabel}
+            </a>
             <span>{f.location}</span>
           </div>
         </div>
