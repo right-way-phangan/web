@@ -1,32 +1,32 @@
 {
   "meta": {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "currency": "THB",
     "source": "Airbnb",
     "sources": [
       {
         "key": "airbnb",
         "label": "Airbnb",
-        "n": 2204,
-        "adrMedian": 3069
+        "n": 2076,
+        "adrMedian": 3100
       }
     ],
     "dedup": {
-      "total": 2204,
-      "unique": 2204
+      "total": 2076,
+      "unique": 2076
     },
     "window": "дефолт Airbnb",
-    "sample": 2204,
-    "withDistrict": 2204,
-    "adrMedianAll": 3069,
+    "sample": 2076,
+    "withDistrict": 2076,
+    "adrMedianAll": 3100,
     "occupancy": {
       "conservative": 0.4,
       "base": 0.55,
       "high": 0.7
     },
-    "occupancyMeasuredAll": 0.54,
-    "nOccupancyAll": 426,
-    "enriched": 599,
+    "occupancyMeasuredAll": 0.566,
+    "nOccupancyAll": 404,
+    "enriched": 600,
     "thbPerUsd": 36.5,
     "appreciation": {
       "conservative": 3,
@@ -38,65 +38,45 @@
   },
   "ranking": [
     "Coconut lane area",
-    "Bottle Beach",
     "Thong Nai Pan Noi",
     "Haad Salad",
-    "Then Sadet",
     "Ban Nok",
+    "Then Sadet",
     "Thong Nai Pan",
+    "Nai Wok",
     "Mae Haad",
+    "Phangan Hospital area",
     "Ban Nai Suan",
     "Hin Kong",
-    "Ban Tai",
-    "Nai Wok",
     "Wok Tum",
+    "Ban Tai",
     "Haad Yao",
     "Sri Thanu",
     "Chaloklum",
     "Haad Rin",
-    "Phangan Hospital area",
     "Madeau Wan",
     "Ban Khai",
+    "Bottle Beach",
     "Khao Khao Haeng"
   ],
   "districts": [
     {
       "name": "Coconut lane area",
       "slug": "coconut-lane-area",
-      "n": 31,
-      "adrMedian": 7000,
-      "adrP25": 3000,
-      "adrP75": 10000,
-      "reviewsMedian": 9,
-      "guestFavoriteShare": 0.19,
+      "n": 20,
+      "adrMedian": 7260,
+      "adrP25": 3437,
+      "adrP75": 9867,
+      "reviewsMedian": 11,
+      "guestFavoriteShare": 0.2,
       "annual": {
-        "conservative": 1022000,
-        "base": 1405250,
-        "high": 1788500
+        "conservative": 1059924,
+        "base": 1457395,
+        "high": 1854866
       },
-      "occupancyMeasured": 0.722,
-      "nOccupancy": 18,
-      "annualMeasured": 1844710,
-      "supplyTag": "under",
-      "yieldOnLandPct": null
-    },
-    {
-      "name": "Bottle Beach",
-      "slug": "bottle-beach",
-      "n": 18,
-      "adrMedian": 5500,
-      "adrP25": 2400,
-      "adrP75": 8000,
-      "reviewsMedian": 31,
-      "guestFavoriteShare": 0.33,
-      "annual": {
-        "conservative": 803000,
-        "base": 1104125,
-        "high": 1405250
-      },
-      "occupancyMeasured": 0.857,
-      "nOccupancy": 14,
-      "annualMeasured": 1720428,
+      "occupancyMeasured": 0.738,
+      "nOccupancy": 10,
+      "annualMeasured": 1955559,
       "supplyTag": "under",
       "yieldOnLandPct": null
     },
@@ -104,503 +84,523 @@
       "name": "Thong Nai Pan Noi",
       "slug": "thong-nai-pan-noi",
       "n": 16,
-      "adrMedian": 5381,
-      "adrP25": 3037,
-      "adrP75": 7437,
-      "reviewsMedian": 61,
-      "guestFavoriteShare": 0.25,
+      "adrMedian": 5756,
+      "adrP25": 3249,
+      "adrP75": 7792,
+      "reviewsMedian": 62,
+      "guestFavoriteShare": 0.19,
       "annual": {
-        "conservative": 785611,
-        "base": 1080216,
-        "high": 1374820
+        "conservative": 840442,
+        "base": 1155607,
+        "high": 1470773
       },
-      "occupancyMeasured": 0.547,
+      "occupancyMeasured": 0.714,
       "nOccupancy": 12,
-      "annualMeasured": 1075306,
+      "annualMeasured": 1500188,
       "supplyTag": "under",
       "yieldOnLandPct": null
     },
     {
       "name": "Haad Salad",
       "slug": "haad-salad",
-      "n": 47,
-      "adrMedian": 4970,
-      "adrP25": 2300,
-      "adrP75": 8200,
-      "reviewsMedian": 26,
-      "guestFavoriteShare": 0.3,
-      "annual": {
-        "conservative": 725620,
-        "base": 997728,
-        "high": 1269835
-      },
-      "occupancyMeasured": 0.619,
-      "nOccupancy": 26,
-      "annualMeasured": 1122897,
-      "supplyTag": null,
-      "yieldOnLandPct": 61.4
-    },
-    {
-      "name": "Then Sadet",
-      "slug": "then-sadet",
-      "n": 17,
-      "adrMedian": 4710,
-      "adrP25": 2553,
-      "adrP75": 8700,
-      "reviewsMedian": 17,
+      "n": 39,
+      "adrMedian": 5117,
+      "adrP25": 2669,
+      "adrP75": 8025,
+      "reviewsMedian": 23,
       "guestFavoriteShare": 0.18,
       "annual": {
-        "conservative": 687660,
-        "base": 945533,
-        "high": 1203405
+        "conservative": 747140,
+        "base": 1027318,
+        "high": 1307496
       },
-      "occupancyMeasured": 0.333,
-      "nOccupancy": 8,
-      "annualMeasured": 572477,
-      "supplyTag": "under",
-      "yieldOnLandPct": null
+      "occupancyMeasured": 0.679,
+      "nOccupancy": 25,
+      "annualMeasured": 1268271,
+      "supplyTag": null,
+      "yieldOnLandPct": 63.2
     },
     {
       "name": "Ban Nok",
       "slug": "ban-nok",
-      "n": 78,
-      "adrMedian": 3664,
-      "adrP25": 1850,
-      "adrP75": 8000,
-      "reviewsMedian": 10,
-      "guestFavoriteShare": 0.1,
+      "n": 60,
+      "adrMedian": 4000,
+      "adrP25": 2200,
+      "adrP75": 8059,
+      "reviewsMedian": 9,
+      "guestFavoriteShare": 0.12,
       "annual": {
-        "conservative": 535017,
-        "base": 735648,
-        "high": 936280
+        "conservative": 584000,
+        "base": 803000,
+        "high": 1022000
       },
-      "occupancyMeasured": 0.476,
-      "nOccupancy": 16,
-      "annualMeasured": 636670,
+      "occupancyMeasured": 0.511,
+      "nOccupancy": 14,
+      "annualMeasured": 746790,
       "supplyTag": null,
-      "yieldOnLandPct": 68.9
+      "yieldOnLandPct": 75.2
+    },
+    {
+      "name": "Then Sadet",
+      "slug": "then-sadet",
+      "n": 14,
+      "adrMedian": 3950,
+      "adrP25": 1741,
+      "adrP75": 6890,
+      "reviewsMedian": 19,
+      "guestFavoriteShare": 0.21,
+      "annual": {
+        "conservative": 576700,
+        "base": 792963,
+        "high": 1009225
+      },
+      "occupancyMeasured": 0.321,
+      "nOccupancy": 7,
+      "annualMeasured": 462802,
+      "supplyTag": "under",
+      "yieldOnLandPct": null
     },
     {
       "name": "Thong Nai Pan",
       "slug": "thong-nai-pan",
-      "n": 44,
-      "adrMedian": 3628,
+      "n": 37,
+      "adrMedian": 3815,
       "adrP25": 2500,
-      "adrP75": 4500,
-      "reviewsMedian": 52,
-      "guestFavoriteShare": 0.2,
+      "adrP75": 4950,
+      "reviewsMedian": 50,
+      "guestFavoriteShare": 0.24,
       "annual": {
-        "conservative": 529615,
-        "base": 728221,
-        "high": 926826
+        "conservative": 557032,
+        "base": 765919,
+        "high": 974807
       },
-      "occupancyMeasured": 0.619,
-      "nOccupancy": 17,
-      "annualMeasured": 819579,
+      "occupancyMeasured": 0.69,
+      "nOccupancy": 15,
+      "annualMeasured": 960881,
       "supplyTag": null,
       "yieldOnLandPct": null
     },
     {
+      "name": "Nai Wok",
+      "slug": "nai-wok",
+      "n": 176,
+      "adrMedian": 3529,
+      "adrP25": 1800,
+      "adrP75": 7500,
+      "reviewsMedian": 20,
+      "guestFavoriteShare": 0.24,
+      "annual": {
+        "conservative": 515234,
+        "base": 708447,
+        "high": 901660
+      },
+      "occupancyMeasured": 0.583,
+      "nOccupancy": 19,
+      "annualMeasured": 750954,
+      "supplyTag": "saturated",
+      "yieldOnLandPct": 32.8
+    },
+    {
       "name": "Mae Haad",
       "slug": "mae-haad",
-      "n": 119,
+      "n": 99,
       "adrMedian": 3500,
-      "adrP25": 2205,
-      "adrP75": 6657,
-      "reviewsMedian": 10,
-      "guestFavoriteShare": 0.13,
+      "adrP25": 2350,
+      "adrP75": 7250,
+      "reviewsMedian": 11,
+      "guestFavoriteShare": 0.12,
       "annual": {
         "conservative": 511000,
         "base": 702625,
         "high": 894250
       },
-      "occupancyMeasured": 0.556,
-      "nOccupancy": 21,
-      "annualMeasured": 710290,
-      "supplyTag": "saturated",
+      "occupancyMeasured": 0.572,
+      "nOccupancy": 20,
+      "annualMeasured": 730091,
+      "supplyTag": null,
+      "yieldOnLandPct": null
+    },
+    {
+      "name": "Phangan Hospital area",
+      "slug": "phangan-hospital-area",
+      "n": 101,
+      "adrMedian": 3420,
+      "adrP25": 2051,
+      "adrP75": 5000,
+      "reviewsMedian": 15,
+      "guestFavoriteShare": 0.25,
+      "annual": {
+        "conservative": 499247,
+        "base": 686465,
+        "high": 873682
+      },
+      "occupancyMeasured": 0.553,
+      "nOccupancy": 26,
+      "annualMeasured": 690833,
+      "supplyTag": null,
       "yieldOnLandPct": null
     },
     {
       "name": "Ban Nai Suan",
       "slug": "ban-nai-suan",
-      "n": 51,
+      "n": 49,
       "adrMedian": 3400,
-      "adrP25": 1500,
-      "adrP75": 6232,
-      "reviewsMedian": 19,
+      "adrP25": 2000,
+      "adrP75": 5871,
+      "reviewsMedian": 21,
       "guestFavoriteShare": 0.18,
       "annual": {
         "conservative": 496400,
         "base": 682550,
         "high": 868700
       },
-      "occupancyMeasured": 0.444,
-      "nOccupancy": 17,
-      "annualMeasured": 551004,
+      "occupancyMeasured": 0.512,
+      "nOccupancy": 21,
+      "annualMeasured": 635392,
       "supplyTag": null,
       "yieldOnLandPct": null
     },
     {
       "name": "Hin Kong",
       "slug": "hin-kong",
-      "n": 336,
-      "adrMedian": 3278,
-      "adrP25": 1995,
-      "adrP75": 5900,
-      "reviewsMedian": 19,
-      "guestFavoriteShare": 0.28,
+      "n": 350,
+      "adrMedian": 3222,
+      "adrP25": 2152,
+      "adrP75": 6000,
+      "reviewsMedian": 17,
+      "guestFavoriteShare": 0.26,
       "annual": {
-        "conservative": 478646,
-        "base": 658139,
-        "high": 837631
+        "conservative": 470485,
+        "base": 646917,
+        "high": 823349
       },
-      "occupancyMeasured": 0.667,
-      "nOccupancy": 28,
-      "annualMeasured": 798143,
+      "occupancyMeasured": 0.643,
+      "nOccupancy": 26,
+      "annualMeasured": 756305,
       "supplyTag": "saturated",
       "yieldOnLandPct": null
-    },
-    {
-      "name": "Ban Tai",
-      "slug": "ban-tai",
-      "n": 206,
-      "adrMedian": 3182,
-      "adrP25": 1776,
-      "adrP75": 6046,
-      "reviewsMedian": 19,
-      "guestFavoriteShare": 0.24,
-      "annual": {
-        "conservative": 464528,
-        "base": 638726,
-        "high": 812924
-      },
-      "occupancyMeasured": 0.381,
-      "nOccupancy": 24,
-      "annualMeasured": 442463,
-      "supplyTag": "saturated",
-      "yieldOnLandPct": 33.7
-    },
-    {
-      "name": "Nai Wok",
-      "slug": "nai-wok",
-      "n": 174,
-      "adrMedian": 3084,
-      "adrP25": 1554,
-      "adrP75": 6000,
-      "reviewsMedian": 18,
-      "guestFavoriteShare": 0.29,
-      "annual": {
-        "conservative": 450264,
-        "base": 619113,
-        "high": 787962
-      },
-      "occupancyMeasured": 0.54,
-      "nOccupancy": 17,
-      "annualMeasured": 607856,
-      "supplyTag": "saturated",
-      "yieldOnLandPct": 28.7
     },
     {
       "name": "Wok Tum",
       "slug": "wok-tum",
-      "n": 66,
-      "adrMedian": 3073,
-      "adrP25": 1863,
-      "adrP75": 5173,
-      "reviewsMedian": 14,
-      "guestFavoriteShare": 0.38,
+      "n": 73,
+      "adrMedian": 3150,
+      "adrP25": 1667,
+      "adrP75": 5558,
+      "reviewsMedian": 20,
+      "guestFavoriteShare": 0.37,
       "annual": {
-        "conservative": 448693,
-        "base": 616953,
-        "high": 785213
+        "conservative": 459900,
+        "base": 632362,
+        "high": 804825
       },
-      "occupancyMeasured": 0.524,
-      "nOccupancy": 24,
-      "annualMeasured": 587788,
+      "occupancyMeasured": 0.429,
+      "nOccupancy": 28,
+      "annualMeasured": 493243,
       "supplyTag": null,
-      "yieldOnLandPct": 19.6
+      "yieldOnLandPct": 20.1
+    },
+    {
+      "name": "Ban Tai",
+      "slug": "ban-tai",
+      "n": 204,
+      "adrMedian": 3073,
+      "adrP25": 1740,
+      "adrP75": 6000,
+      "reviewsMedian": 19,
+      "guestFavoriteShare": 0.22,
+      "annual": {
+        "conservative": 448658,
+        "base": 616905,
+        "high": 785152
+      },
+      "occupancyMeasured": 0.381,
+      "nOccupancy": 25,
+      "annualMeasured": 427347,
+      "supplyTag": "saturated",
+      "yieldOnLandPct": 32.6
     },
     {
       "name": "Haad Yao",
       "slug": "haad-yao",
-      "n": 157,
-      "adrMedian": 3067,
-      "adrP25": 1672,
-      "adrP75": 6521,
-      "reviewsMedian": 18,
-      "guestFavoriteShare": 0.24,
+      "n": 146,
+      "adrMedian": 3006,
+      "adrP25": 1998,
+      "adrP75": 6000,
+      "reviewsMedian": 16,
+      "guestFavoriteShare": 0.21,
       "annual": {
-        "conservative": 447718,
-        "base": 615612,
-        "high": 783506
+        "conservative": 438949,
+        "base": 603555,
+        "high": 768161
       },
-      "occupancyMeasured": 0.564,
-      "nOccupancy": 26,
-      "annualMeasured": 630722,
+      "occupancyMeasured": 0.667,
+      "nOccupancy": 29,
+      "annualMeasured": 731947,
       "supplyTag": "saturated",
-      "yieldOnLandPct": 30.8
+      "yieldOnLandPct": 30.2
     },
     {
       "name": "Sri Thanu",
       "slug": "sri-thanu",
-      "n": 34,
-      "adrMedian": 2992,
-      "adrP25": 1693,
-      "adrP75": 4580,
-      "reviewsMedian": 13,
-      "guestFavoriteShare": 0.26,
+      "n": 32,
+      "adrMedian": 2930,
+      "adrP25": 1700,
+      "adrP75": 4550,
+      "reviewsMedian": 12,
+      "guestFavoriteShare": 0.25,
       "annual": {
-        "conservative": 436774,
-        "base": 600564,
-        "high": 764354
+        "conservative": 427853,
+        "base": 588298,
+        "high": 748743
       },
-      "occupancyMeasured": 0.477,
-      "nOccupancy": 22,
-      "annualMeasured": 520307,
+      "occupancyMeasured": 0.476,
+      "nOccupancy": 21,
+      "annualMeasured": 509145,
       "supplyTag": null,
-      "yieldOnLandPct": 35.6
+      "yieldOnLandPct": 34.9
     },
     {
       "name": "Chaloklum",
       "slug": "chaloklum",
-      "n": 218,
-      "adrMedian": 2710,
-      "adrP25": 1530,
-      "adrP75": 5561,
+      "n": 175,
+      "adrMedian": 2924,
+      "adrP25": 2124,
+      "adrP75": 5390,
       "reviewsMedian": 14,
-      "guestFavoriteShare": 0.2,
+      "guestFavoriteShare": 0.17,
       "annual": {
-        "conservative": 395660,
-        "base": 544032,
-        "high": 692405
+        "conservative": 426831,
+        "base": 586893,
+        "high": 746954
       },
-      "occupancyMeasured": 0.556,
-      "nOccupancy": 23,
-      "annualMeasured": 549967,
+      "occupancyMeasured": 0.506,
+      "nOccupancy": 20,
+      "annualMeasured": 539941,
       "supplyTag": "saturated",
-      "yieldOnLandPct": 30.8
+      "yieldOnLandPct": 33.2
     },
     {
       "name": "Haad Rin",
       "slug": "haad-rin",
-      "n": 282,
-      "adrMedian": 2698,
-      "adrP25": 1337,
+      "n": 277,
+      "adrMedian": 2870,
+      "adrP25": 1449,
       "adrP75": 5100,
-      "reviewsMedian": 12,
-      "guestFavoriteShare": 0.07,
+      "reviewsMedian": 11,
+      "guestFavoriteShare": 0.08,
       "annual": {
-        "conservative": 393879,
-        "base": 541583,
-        "high": 689288
+        "conservative": 419020,
+        "base": 576152,
+        "high": 733285
       },
-      "occupancyMeasured": 0.381,
-      "nOccupancy": 27,
-      "annualMeasured": 375170,
+      "occupancyMeasured": 0.571,
+      "nOccupancy": 23,
+      "annualMeasured": 598151,
       "supplyTag": "saturated",
-      "yieldOnLandPct": 10.8
-    },
-    {
-      "name": "Phangan Hospital area",
-      "slug": "phangan-hospital-area",
-      "n": 99,
-      "adrMedian": 2650,
-      "adrP25": 1974,
-      "adrP75": 4408,
-      "reviewsMedian": 24,
-      "guestFavoriteShare": 0.24,
-      "annual": {
-        "conservative": 386900,
-        "base": 531988,
-        "high": 677075
-      },
-      "occupancyMeasured": 0.508,
-      "nOccupancy": 29,
-      "annualMeasured": 491363,
-      "supplyTag": null,
-      "yieldOnLandPct": null
+      "yieldOnLandPct": 11.5
     },
     {
       "name": "Madeau Wan",
       "slug": "madeau-wan",
-      "n": 38,
+      "n": 35,
+      "adrMedian": 2550,
+      "adrP25": 1800,
+      "adrP75": 6790,
+      "reviewsMedian": 11,
+      "guestFavoriteShare": 0.31,
+      "annual": {
+        "conservative": 372300,
+        "base": 511913,
+        "high": 651525
+      },
+      "occupancyMeasured": 0.429,
+      "nOccupancy": 21,
+      "annualMeasured": 399292,
+      "supplyTag": null,
+      "yieldOnLandPct": 39.6
+    },
+    {
+      "name": "Ban Khai",
+      "slug": "ban-khai",
+      "n": 138,
       "adrMedian": 2500,
-      "adrP25": 1688,
-      "adrP75": 6846,
-      "reviewsMedian": 10,
-      "guestFavoriteShare": 0.39,
+      "adrP25": 1747,
+      "adrP75": 3700,
+      "reviewsMedian": 14,
+      "guestFavoriteShare": 0.16,
       "annual": {
         "conservative": 365000,
         "base": 501875,
         "high": 638750
       },
-      "occupancyMeasured": 0.317,
+      "occupancyMeasured": 0.345,
       "nOccupancy": 21,
-      "annualMeasured": 289262,
-      "supplyTag": null,
-      "yieldOnLandPct": 38.8
+      "annualMeasured": 314812,
+      "supplyTag": "saturated",
+      "yieldOnLandPct": 41.8
     },
     {
-      "name": "Ban Khai",
-      "slug": "ban-khai",
-      "n": 154,
+      "name": "Bottle Beach",
+      "slug": "bottle-beach",
+      "n": 13,
       "adrMedian": 2400,
-      "adrP25": 1680,
-      "adrP75": 3480,
-      "reviewsMedian": 16,
-      "guestFavoriteShare": 0.17,
+      "adrP25": 1973,
+      "adrP75": 4275,
+      "reviewsMedian": 66,
+      "guestFavoriteShare": 0.46,
       "annual": {
         "conservative": 350400,
         "base": 481800,
         "high": 613200
       },
-      "occupancyMeasured": 0.381,
-      "nOccupancy": 23,
-      "annualMeasured": 333756,
-      "supplyTag": "saturated",
-      "yieldOnLandPct": 40.2
+      "occupancyMeasured": 0.774,
+      "nOccupancy": 8,
+      "annualMeasured": 678024,
+      "supplyTag": "under",
+      "yieldOnLandPct": null
     },
     {
       "name": "Khao Khao Haeng",
       "slug": "khao-khao-haeng",
-      "n": 19,
-      "adrMedian": 2080,
-      "adrP25": 1399,
-      "adrP75": 3065,
+      "n": 22,
+      "adrMedian": 2374,
+      "adrP25": 1914,
+      "adrP75": 3178,
       "reviewsMedian": 21,
-      "guestFavoriteShare": 0.32,
+      "guestFavoriteShare": 0.27,
       "annual": {
-        "conservative": 303680,
-        "base": 417560,
-        "high": 531440
+        "conservative": 346640,
+        "base": 476631,
+        "high": 606621
       },
-      "occupancyMeasured": 0.254,
+      "occupancyMeasured": 0.298,
       "nOccupancy": 13,
-      "annualMeasured": 192837,
+      "annualMeasured": 258247,
       "supplyTag": "under",
-      "yieldOnLandPct": 39.0
+      "yieldOnLandPct": 44.6
     }
   ],
   "byType": [
     {
       "type": "villa",
       "label": "Villa",
-      "n": 288,
-      "adrMedian": 7460,
+      "n": 257,
+      "adrMedian": 6983,
       "reviewsMedian": 21,
-      "ratingMedian": 4.94
+      "ratingMedian": 4.92
     },
     {
       "type": "chalet",
       "label": "Chalet",
       "n": 3,
-      "adrMedian": 3716,
+      "adrMedian": 3403,
       "reviewsMedian": 116,
       "ratingMedian": 4.91
     },
     {
       "type": "apartment",
       "label": "Apartment",
-      "n": 238,
-      "adrMedian": 3675,
-      "reviewsMedian": 17,
-      "ratingMedian": 4.86
-    },
-    {
-      "type": "house",
-      "label": "House / home",
-      "n": 1171,
-      "adrMedian": 3000,
-      "reviewsMedian": 14,
-      "ratingMedian": 4.91
+      "n": 229,
+      "adrMedian": 3308,
+      "reviewsMedian": 16,
+      "ratingMedian": 4.84
     },
     {
       "type": "cottage",
       "label": "Cottage",
-      "n": 9,
-      "adrMedian": 2466,
-      "reviewsMedian": 52,
+      "n": 8,
+      "adrMedian": 3172,
+      "reviewsMedian": 59,
+      "ratingMedian": 4.88
+    },
+    {
+      "type": "house",
+      "label": "House / home",
+      "n": 1107,
+      "adrMedian": 3020,
+      "reviewsMedian": 14,
       "ratingMedian": 4.9
     },
     {
       "type": "bungalow",
       "label": "Bungalow",
-      "n": 95,
-      "adrMedian": 2205,
-      "reviewsMedian": 35,
-      "ratingMedian": 4.87
-    },
-    {
-      "type": "condo",
-      "label": "Condo",
-      "n": 3,
-      "adrMedian": 2115,
-      "reviewsMedian": 6,
-      "ratingMedian": 4.75
+      "n": 83,
+      "adrMedian": 2669,
+      "reviewsMedian": 43,
+      "ratingMedian": 4.88
     },
     {
       "type": "cabin",
       "label": "Cabin",
-      "n": 21,
-      "adrMedian": 1958,
-      "reviewsMedian": 15,
+      "n": 17,
+      "adrMedian": 1900,
+      "reviewsMedian": 17,
       "ratingMedian": 4.83
+    },
+    {
+      "type": "condo",
+      "label": "Condo",
+      "n": 2,
+      "adrMedian": 1864,
+      "reviewsMedian": 38,
+      "ratingMedian": 4.75
     }
   ],
   "byBedrooms": [
     {
       "bedrooms": 0,
-      "n": 87,
-      "adrMedian": 1680,
-      "reviewsMedian": 22
+      "n": 88,
+      "adrMedian": 1724,
+      "reviewsMedian": 19
     },
     {
       "bedrooms": 1,
-      "n": 390,
-      "adrMedian": 2500,
-      "reviewsMedian": 20
+      "n": 385,
+      "adrMedian": 2600,
+      "reviewsMedian": 19
     },
     {
       "bedrooms": 2,
-      "n": 277,
-      "adrMedian": 4796,
-      "reviewsMedian": 17
+      "n": 284,
+      "adrMedian": 4950,
+      "reviewsMedian": 14
     },
     {
       "bedrooms": 3,
-      "n": 72,
-      "adrMedian": 8600,
-      "reviewsMedian": 10
+      "n": 76,
+      "adrMedian": 8030,
+      "reviewsMedian": 11
     },
     {
       "bedrooms": 4,
-      "n": 33,
-      "adrMedian": 12145,
+      "n": 34,
+      "adrMedian": 12742,
       "reviewsMedian": 24
     },
     {
       "bedrooms": 5,
-      "n": 6,
-      "adrMedian": 16683,
-      "reviewsMedian": 7
+      "n": 7,
+      "adrMedian": 17700,
+      "reviewsMedian": 9
     },
     {
       "bedrooms": 6,
-      "n": 9,
+      "n": 7,
       "adrMedian": 777,
-      "reviewsMedian": 6
+      "reviewsMedian": 5
     },
     {
       "bedrooms": 7,
-      "n": 1,
-      "adrMedian": 20647,
+      "n": 2,
+      "adrMedian": 27254,
       "reviewsMedian": 48
     },
     {
       "bedrooms": 8,
-      "n": 6,
+      "n": 5,
       "adrMedian": 777,
-      "reviewsMedian": 30
+      "reviewsMedian": null
     },
     {
       "bedrooms": 9,
@@ -628,68 +628,68 @@
       "slug": "haad-rin",
       "bedrooms": 1,
       "n": 28,
-      "adrMedian": 1870,
-      "adrP25": 1392,
-      "adrP75": 2716
-    },
-    {
-      "district": "Ban Khai",
-      "slug": "ban-khai",
-      "bedrooms": 1,
-      "n": 19,
-      "adrMedian": 2900,
-      "adrP25": 2112,
-      "adrP75": 3480
+      "adrMedian": 1970,
+      "adrP25": 1500,
+      "adrP75": 2767
     },
     {
       "district": "Ban Khai",
       "slug": "ban-khai",
       "bedrooms": 2,
-      "n": 10,
-      "adrMedian": 6844,
-      "adrP25": 4848,
+      "n": 11,
+      "adrMedian": 6746,
+      "adrP25": 2574,
       "adrP75": 10000
+    },
+    {
+      "district": "Ban Khai",
+      "slug": "ban-khai",
+      "bedrooms": 1,
+      "n": 23,
+      "adrMedian": 2945,
+      "adrP25": 2400,
+      "adrP75": 3240
+    },
+    {
+      "district": "Haad Rin",
+      "slug": "haad-rin",
+      "bedrooms": 2,
+      "n": 10,
+      "adrMedian": 3750,
+      "adrP25": 2500,
+      "adrP75": 4660
     },
     {
       "district": "Haad Rin",
       "slug": "haad-rin",
       "bedrooms": 3,
       "n": 2,
-      "adrMedian": 7604
-    },
-    {
-      "district": "Ban Khai",
-      "slug": "ban-khai",
-      "bedrooms": 0,
-      "n": 13,
-      "adrMedian": 1750,
-      "adrP25": 1680,
-      "adrP75": 2366
+      "adrMedian": 7837
     },
     {
       "district": "Haad Rin",
       "slug": "haad-rin",
       "bedrooms": 0,
       "n": 7,
-      "adrMedian": 1418,
-      "adrP25": 1200,
-      "adrP75": 1459
+      "adrMedian": 1563,
+      "adrP25": 1418,
+      "adrP75": 1564
     },
     {
-      "district": "Haad Rin",
-      "slug": "haad-rin",
-      "bedrooms": 2,
-      "n": 9,
-      "adrMedian": 4000,
-      "adrP25": 3500,
-      "adrP75": 4454
+      "district": "Ban Khai",
+      "slug": "ban-khai",
+      "bedrooms": 0,
+      "n": 10,
+      "adrMedian": 1850,
+      "adrP25": 1600,
+      "adrP75": 4050
     },
     {
       "district": "Haad Rin",
       "slug": "haad-rin",
       "bedrooms": 4,
-      "n": 6,
-      "adrMedian": 892,
+      "n": 5,
+      "adrMedian": 840,
       "adrP25": 840,
       "adrP75": 945
     },
@@ -706,8 +706,8 @@
       "district": "Haad Rin",
       "slug": "haad-rin",
       "bedrooms": 6,
-      "n": 7,
-      "adrMedian": 735,
+      "n": 6,
+      "adrMedian": 756,
       "adrP25": 735,
       "adrP75": 777
     },
@@ -715,661 +715,647 @@
       "district": "Nai Wok",
       "slug": "nai-wok",
       "bedrooms": 2,
-      "n": 18,
-      "adrMedian": 4445,
-      "adrP25": 3180,
-      "adrP75": 8000
-    },
-    {
-      "district": "Nai Wok",
-      "slug": "nai-wok",
-      "bedrooms": 1,
-      "n": 21,
-      "adrMedian": 3465,
-      "adrP25": 2000,
-      "adrP75": 5185
-    },
-    {
-      "district": "Nai Wok",
-      "slug": "nai-wok",
-      "bedrooms": 4,
-      "n": 8,
-      "adrMedian": 24797,
-      "adrP25": 18449,
-      "adrP75": 26132
-    },
-    {
-      "district": "Nai Wok",
-      "slug": "nai-wok",
-      "bedrooms": 3,
-      "n": 3,
-      "adrMedian": 18334
+      "n": 22,
+      "adrMedian": 4740,
+      "adrP25": 4250,
+      "adrP75": 8605
     },
     {
       "district": "Nai Wok",
       "slug": "nai-wok",
       "bedrooms": 5,
       "n": 3,
-      "adrMedian": 18060
+      "adrMedian": 18300
     },
     {
-      "district": "Ban Tai",
-      "slug": "ban-tai",
-      "bedrooms": 1,
-      "n": 27,
-      "adrMedian": 2695,
-      "adrP25": 2181,
-      "adrP75": 5412
-    },
-    {
-      "district": "Phangan Hospital area",
-      "slug": "phangan-hospital-area",
-      "bedrooms": 1,
-      "n": 26,
-      "adrMedian": 2014,
-      "adrP25": 1639,
-      "adrP75": 2416
-    },
-    {
-      "district": "Ban Tai",
-      "slug": "ban-tai",
-      "bedrooms": 2,
-      "n": 31,
-      "adrMedian": 5800,
-      "adrP25": 4300,
-      "adrP75": 9744
-    },
-    {
-      "district": "Phangan Hospital area",
-      "slug": "phangan-hospital-area",
-      "bedrooms": 2,
-      "n": 16,
-      "adrMedian": 5648,
-      "adrP25": 2860,
-      "adrP75": 6464
-    },
-    {
-      "district": "Phangan Hospital area",
-      "slug": "phangan-hospital-area",
-      "bedrooms": 0,
+      "district": "Nai Wok",
+      "slug": "nai-wok",
+      "bedrooms": 3,
       "n": 5,
-      "adrMedian": 3818,
-      "adrP25": 2797,
-      "adrP75": 4560
+      "adrMedian": 16544,
+      "adrP25": 15084,
+      "adrP75": 16852
     },
     {
-      "district": "Ban Nai Suan",
-      "slug": "ban-nai-suan",
-      "bedrooms": 2,
-      "n": 14,
-      "adrMedian": 3339,
-      "adrP25": 2100,
-      "adrP75": 6202
-    },
-    {
-      "district": "Ban Nai Suan",
-      "slug": "ban-nai-suan",
+      "district": "Nai Wok",
+      "slug": "nai-wok",
       "bedrooms": 1,
-      "n": 11,
-      "adrMedian": 1500,
-      "adrP25": 1110,
-      "adrP75": 3625
+      "n": 20,
+      "adrMedian": 4331,
+      "adrP25": 2617,
+      "adrP75": 5804
+    },
+    {
+      "district": "Nai Wok",
+      "slug": "nai-wok",
+      "bedrooms": 4,
+      "n": 6,
+      "adrMedian": 23485,
+      "adrP25": 18759,
+      "adrP75": 26180
+    },
+    {
+      "district": "Nai Wok",
+      "slug": "nai-wok",
+      "bedrooms": 7,
+      "n": 2,
+      "adrMedian": 27254
     },
     {
       "district": "Phangan Hospital area",
       "slug": "phangan-hospital-area",
-      "bedrooms": 4,
-      "n": 2,
-      "adrMedian": 12321
+      "bedrooms": 1,
+      "n": 22,
+      "adrMedian": 2019,
+      "adrP25": 1619,
+      "adrP75": 3006
     },
     {
       "district": "Ban Tai",
       "slug": "ban-tai",
-      "bedrooms": 0,
-      "n": 10,
-      "adrMedian": 1056,
-      "adrP25": 696,
-      "adrP75": 2016
+      "bedrooms": 2,
+      "n": 29,
+      "adrMedian": 6600,
+      "adrP25": 4000,
+      "adrP75": 8071
+    },
+    {
+      "district": "Ban Tai",
+      "slug": "ban-tai",
+      "bedrooms": 1,
+      "n": 23,
+      "adrMedian": 2900,
+      "adrP25": 1624,
+      "adrP75": 4297
+    },
+    {
+      "district": "Phangan Hospital area",
+      "slug": "phangan-hospital-area",
+      "bedrooms": 3,
+      "n": 5,
+      "adrMedian": 4774,
+      "adrP25": 4440,
+      "adrP75": 6960
+    },
+    {
+      "district": "Phangan Hospital area",
+      "slug": "phangan-hospital-area",
+      "bedrooms": 2,
+      "n": 26,
+      "adrMedian": 4314,
+      "adrP25": 3500,
+      "adrP75": 6387
     },
     {
       "district": "Ban Nai Suan",
       "slug": "ban-nai-suan",
       "bedrooms": 3,
       "n": 6,
-      "adrMedian": 5450,
+      "adrMedian": 5529,
       "adrP25": 4900,
-      "adrP75": 7400
-    },
-    {
-      "district": "Phangan Hospital area",
-      "slug": "phangan-hospital-area",
-      "bedrooms": 3,
-      "n": 5,
-      "adrMedian": 5668,
-      "adrP25": 4408,
-      "adrP75": 11121
+      "adrP75": 6255
     },
     {
       "district": "Nai Wok",
       "slug": "nai-wok",
       "bedrooms": 0,
-      "n": 12,
-      "adrMedian": 1029,
-      "adrP25": 912,
-      "adrP75": 1060
+      "n": 14,
+      "adrMedian": 1250,
+      "adrP25": 800,
+      "adrP75": 1640
+    },
+    {
+      "district": "Phangan Hospital area",
+      "slug": "phangan-hospital-area",
+      "bedrooms": 4,
+      "n": 3,
+      "adrMedian": 7250
+    },
+    {
+      "district": "Ban Nai Suan",
+      "slug": "ban-nai-suan",
+      "bedrooms": 2,
+      "n": 14,
+      "adrMedian": 4337,
+      "adrP25": 2550,
+      "adrP75": 6402
+    },
+    {
+      "district": "Phangan Hospital area",
+      "slug": "phangan-hospital-area",
+      "bedrooms": 0,
+      "n": 6,
+      "adrMedian": 2646,
+      "adrP25": 1740,
+      "adrP75": 4409
+    },
+    {
+      "district": "Ban Tai",
+      "slug": "ban-tai",
+      "bedrooms": 3,
+      "n": 6,
+      "adrMedian": 6838,
+      "adrP25": 5750,
+      "adrP75": 8500
+    },
+    {
+      "district": "Ban Nai Suan",
+      "slug": "ban-nai-suan",
+      "bedrooms": 1,
+      "n": 10,
+      "adrMedian": 2514,
+      "adrP25": 1464,
+      "adrP75": 3157
     },
     {
       "district": "Ban Nai Suan",
       "slug": "ban-nai-suan",
       "bedrooms": 4,
       "n": 2,
-      "adrMedian": 10616
+      "adrMedian": 11903
     },
     {
       "district": "Ban Tai",
       "slug": "ban-tai",
-      "bedrooms": 3,
-      "n": 3,
-      "adrMedian": 6000
+      "bedrooms": 0,
+      "n": 12,
+      "adrMedian": 1290,
+      "adrP25": 930,
+      "adrP75": 1700
     },
     {
       "district": "Khao Khao Haeng",
       "slug": "khao-khao-haeng",
       "bedrooms": 2,
-      "n": 7,
-      "adrMedian": 4000,
-      "adrP25": 3000,
-      "adrP75": 5454
-    },
-    {
-      "district": "Khao Khao Haeng",
-      "slug": "khao-khao-haeng",
-      "bedrooms": 1,
-      "n": 10,
-      "adrMedian": 1450,
-      "adrP25": 1108,
-      "adrP75": 1678
+      "n": 8,
+      "adrMedian": 3417,
+      "adrP25": 2800,
+      "adrP75": 5180
     },
     {
       "district": "Ban Tai",
       "slug": "ban-tai",
       "bedrooms": 4,
-      "n": 2,
-      "adrMedian": 8150
+      "n": 4,
+      "adrMedian": 12492
+    },
+    {
+      "district": "Khao Khao Haeng",
+      "slug": "khao-khao-haeng",
+      "bedrooms": 1,
+      "n": 12,
+      "adrMedian": 2082,
+      "adrP25": 1663,
+      "adrP75": 2248
     },
     {
       "district": "Khao Khao Haeng",
       "slug": "khao-khao-haeng",
       "bedrooms": 0,
       "n": 2,
-      "adrMedian": 2175
+      "adrMedian": 2357
     },
     {
       "district": "Then Sadet",
       "slug": "then-sadet",
       "bedrooms": 1,
-      "n": 14,
-      "adrMedian": 3830,
-      "adrP25": 2500,
-      "adrP75": 6890
+      "n": 13,
+      "adrMedian": 3900,
+      "adrP25": 1741,
+      "adrP75": 6630
     },
     {
-      "district": "Then Sadet",
-      "slug": "then-sadet",
+      "district": "Hin Kong",
+      "slug": "hin-kong",
       "bedrooms": 2,
-      "n": 2,
-      "adrMedian": 16516
+      "n": 31,
+      "adrMedian": 3986,
+      "adrP25": 2853,
+      "adrP75": 7500
     },
     {
       "district": "Hin Kong",
       "slug": "hin-kong",
       "bedrooms": 1,
-      "n": 39,
-      "adrMedian": 2815,
-      "adrP25": 1719,
-      "adrP75": 3969
-    },
-    {
-      "district": "Hin Kong",
-      "slug": "hin-kong",
-      "bedrooms": 2,
-      "n": 28,
-      "adrMedian": 3873,
-      "adrP25": 3000,
-      "adrP75": 7835
-    },
-    {
-      "district": "Hin Kong",
-      "slug": "hin-kong",
-      "bedrooms": 0,
-      "n": 8,
-      "adrMedian": 2188,
-      "adrP25": 1950,
-      "adrP75": 2600
+      "n": 43,
+      "adrMedian": 2947,
+      "adrP25": 1900,
+      "adrP75": 3535
     },
     {
       "district": "Hin Kong",
       "slug": "hin-kong",
       "bedrooms": 3,
-      "n": 5,
-      "adrMedian": 10588,
-      "adrP25": 8354,
-      "adrP75": 12335
+      "n": 8,
+      "adrMedian": 9833,
+      "adrP25": 9072,
+      "adrP75": 11094
+    },
+    {
+      "district": "Hin Kong",
+      "slug": "hin-kong",
+      "bedrooms": 0,
+      "n": 13,
+      "adrMedian": 2038,
+      "adrP25": 1018,
+      "adrP75": 4592
+    },
+    {
+      "district": "Madeau Wan",
+      "slug": "madeau-wan",
+      "bedrooms": 2,
+      "n": 12,
+      "adrMedian": 4500,
+      "adrP25": 3000,
+      "adrP75": 7133
     },
     {
       "district": "Wok Tum",
       "slug": "wok-tum",
       "bedrooms": 2,
       "n": 22,
-      "adrMedian": 4210,
-      "adrP25": 3069,
-      "adrP75": 6452
-    },
-    {
-      "district": "Sri Thanu",
-      "slug": "sri-thanu",
-      "bedrooms": 1,
-      "n": 17,
-      "adrMedian": 2581,
-      "adrP25": 1480,
-      "adrP75": 3570
+      "adrMedian": 4136,
+      "adrP25": 3200,
+      "adrP75": 5000
     },
     {
       "district": "Wok Tum",
       "slug": "wok-tum",
       "bedrooms": 1,
       "n": 18,
-      "adrMedian": 2660,
-      "adrP25": 1466,
-      "adrP75": 3076
+      "adrMedian": 1638,
+      "adrP25": 1348,
+      "adrP75": 2356
+    },
+    {
+      "district": "Ban Nok",
+      "slug": "ban-nok",
+      "bedrooms": 2,
+      "n": 8,
+      "adrMedian": 3650,
+      "adrP25": 2900,
+      "adrP75": 4500
     },
     {
       "district": "Coconut lane area",
       "slug": "coconut-lane-area",
       "bedrooms": 2,
-      "n": 7,
-      "adrMedian": 7000,
-      "adrP25": 5700,
-      "adrP75": 7000
+      "n": 6,
+      "adrMedian": 7600,
+      "adrP25": 5833,
+      "adrP75": 11850
     },
     {
       "district": "Madeau Wan",
       "slug": "madeau-wan",
-      "bedrooms": 2,
-      "n": 15,
-      "adrMedian": 6000,
-      "adrP25": 2980,
-      "adrP75": 7800
+      "bedrooms": 1,
+      "n": 14,
+      "adrMedian": 1800,
+      "adrP25": 1478,
+      "adrP75": 2200
     },
     {
       "district": "Sri Thanu",
       "slug": "sri-thanu",
       "bedrooms": 0,
       "n": 4,
-      "adrMedian": 2824
+      "adrMedian": 1865
     },
     {
-      "district": "Madeau Wan",
-      "slug": "madeau-wan",
+      "district": "Sri Thanu",
+      "slug": "sri-thanu",
       "bedrooms": 1,
-      "n": 13,
-      "adrMedian": 1691,
-      "adrP25": 1323,
-      "adrP75": 2000
-    },
-    {
-      "district": "Coconut lane area",
-      "slug": "coconut-lane-area",
-      "bedrooms": 1,
-      "n": 14,
-      "adrMedian": 2808,
-      "adrP25": 1460,
-      "adrP75": 5714
+      "n": 19,
+      "adrMedian": 2838,
+      "adrP25": 1505,
+      "adrP75": 3800
     },
     {
       "district": "Coconut lane area",
       "slug": "coconut-lane-area",
       "bedrooms": 3,
-      "n": 8,
-      "adrMedian": 13226,
-      "adrP25": 12480,
-      "adrP75": 16491
+      "n": 4,
+      "adrMedian": 12526
     },
     {
-      "district": "Madeau Wan",
-      "slug": "madeau-wan",
+      "district": "Sri Thanu",
+      "slug": "sri-thanu",
+      "bedrooms": 4,
+      "n": 2,
+      "adrMedian": 7030
+    },
+    {
+      "district": "Wok Tum",
+      "slug": "wok-tum",
       "bedrooms": 3,
       "n": 2,
-      "adrMedian": 7210
-    },
-    {
-      "district": "Madeau Wan",
-      "slug": "madeau-wan",
-      "bedrooms": 0,
-      "n": 3,
-      "adrMedian": 1200
+      "adrMedian": 6440
     },
     {
       "district": "Sri Thanu",
       "slug": "sri-thanu",
       "bedrooms": 2,
-      "n": 8,
-      "adrMedian": 4952,
-      "adrP25": 3648,
-      "adrP75": 6300
-    },
-    {
-      "district": "Ban Nok",
-      "slug": "ban-nok",
-      "bedrooms": 2,
-      "n": 10,
-      "adrMedian": 3775,
-      "adrP25": 2643,
-      "adrP75": 4736
+      "n": 6,
+      "adrMedian": 4444,
+      "adrP25": 3323,
+      "adrP75": 6567
     },
     {
       "district": "Ban Nok",
       "slug": "ban-nok",
       "bedrooms": 3,
-      "n": 8,
+      "n": 9,
       "adrMedian": 8000,
-      "adrP25": 6290,
-      "adrP75": 8372
+      "adrP25": 7300,
+      "adrP75": 9833
     },
     {
-      "district": "Sri Thanu",
-      "slug": "sri-thanu",
-      "bedrooms": 3,
-      "n": 3,
-      "adrMedian": 10677
+      "district": "Madeau Wan",
+      "slug": "madeau-wan",
+      "bedrooms": 0,
+      "n": 2,
+      "adrMedian": 1488
+    },
+    {
+      "district": "Coconut lane area",
+      "slug": "coconut-lane-area",
+      "bedrooms": 1,
+      "n": 8,
+      "adrMedian": 3749,
+      "adrP25": 3200,
+      "adrP75": 4267
     },
     {
       "district": "Ban Nok",
       "slug": "ban-nok",
       "bedrooms": 1,
-      "n": 16,
-      "adrMedian": 2229,
-      "adrP25": 1500,
-      "adrP75": 4160
+      "n": 15,
+      "adrMedian": 2360,
+      "adrP25": 1560,
+      "adrP75": 2650
     },
     {
-      "district": "Ban Nok",
-      "slug": "ban-nok",
-      "bedrooms": 0,
-      "n": 2,
-      "adrMedian": 27565
+      "district": "Madeau Wan",
+      "slug": "madeau-wan",
+      "bedrooms": 3,
+      "n": 4,
+      "adrMedian": 7230
     },
     {
       "district": "Thong Nai Pan",
       "slug": "thong-nai-pan",
-      "bedrooms": 2,
-      "n": 10,
-      "adrMedian": 3733,
-      "adrP25": 3431,
-      "adrP75": 4873
+      "bedrooms": 1,
+      "n": 21,
+      "adrMedian": 3675,
+      "adrP25": 2500,
+      "adrP75": 4480
     },
     {
       "district": "Haad Yao",
       "slug": "haad-yao",
       "bedrooms": 1,
-      "n": 25,
-      "adrMedian": 2672,
-      "adrP25": 1889,
-      "adrP75": 5780
+      "n": 24,
+      "adrMedian": 2900,
+      "adrP25": 1974,
+      "adrP75": 5755
     },
     {
       "district": "Haad Salad",
       "slug": "haad-salad",
       "bedrooms": 1,
       "n": 19,
-      "adrMedian": 3400,
-      "adrP25": 1741,
-      "adrP75": 7911
+      "adrMedian": 2900,
+      "adrP25": 1697,
+      "adrP75": 7808
     },
     {
-      "district": "Haad Yao",
-      "slug": "haad-yao",
+      "district": "Haad Salad",
+      "slug": "haad-salad",
       "bedrooms": 2,
       "n": 11,
-      "adrMedian": 7600,
-      "adrP25": 4000,
-      "adrP75": 11900
+      "adrMedian": 7650,
+      "adrP25": 5117,
+      "adrP75": 9336
     },
     {
       "district": "Haad Yao",
       "slug": "haad-yao",
-      "bedrooms": 0,
+      "bedrooms": 2,
+      "n": 14,
+      "adrMedian": 6300,
+      "adrP25": 4104,
+      "adrP75": 8200
+    },
+    {
+      "district": "Haad Yao",
+      "slug": "haad-yao",
+      "bedrooms": 3,
       "n": 5,
-      "adrMedian": 2150,
-      "adrP25": 1622,
-      "adrP75": 3067
+      "adrMedian": 8082,
+      "adrP25": 5100,
+      "adrP75": 9570
     },
     {
       "district": "Haad Yao",
       "slug": "haad-yao",
-      "bedrooms": 3,
-      "n": 2,
-      "adrMedian": 7769
-    },
-    {
-      "district": "Haad Salad",
-      "slug": "haad-salad",
-      "bedrooms": 2,
-      "n": 7,
-      "adrMedian": 8081,
-      "adrP25": 5735,
-      "adrP75": 8533
-    },
-    {
-      "district": "Haad Salad",
-      "slug": "haad-salad",
-      "bedrooms": 3,
-      "n": 4,
-      "adrMedian": 12336
-    },
-    {
-      "district": "Haad Yao",
-      "slug": "haad-yao",
-      "bedrooms": 4,
-      "n": 2,
-      "adrMedian": 16572
+      "bedrooms": 0,
+      "n": 3,
+      "adrMedian": 4247
     },
     {
       "district": "Haad Salad",
       "slug": "haad-salad",
       "bedrooms": 0,
       "n": 2,
-      "adrMedian": 5056
+      "adrMedian": 5467
     },
     {
       "district": "Chaloklum",
       "slug": "chaloklum",
       "bedrooms": 1,
-      "n": 18,
-      "adrMedian": 1992,
-      "adrP25": 1204,
-      "adrP75": 3000
+      "n": 19,
+      "adrMedian": 2500,
+      "adrP25": 1409,
+      "adrP75": 3390
     },
     {
       "district": "Chaloklum",
       "slug": "chaloklum",
       "bedrooms": 2,
-      "n": 30,
-      "adrMedian": 4773,
-      "adrP25": 2739,
-      "adrP75": 6802
-    },
-    {
-      "district": "Mae Haad",
-      "slug": "mae-haad",
-      "bedrooms": 2,
-      "n": 13,
-      "adrMedian": 5000,
-      "adrP25": 3282,
-      "adrP75": 6316
-    },
-    {
-      "district": "Chaloklum",
-      "slug": "chaloklum",
-      "bedrooms": 3,
-      "n": 8,
-      "adrMedian": 11219,
-      "adrP25": 7538,
-      "adrP75": 20000
-    },
-    {
-      "district": "Chaloklum",
-      "slug": "chaloklum",
-      "bedrooms": 0,
-      "n": 7,
-      "adrMedian": 950,
-      "adrP25": 950,
-      "adrP75": 1168
+      "n": 25,
+      "adrMedian": 5500,
+      "adrP25": 3667,
+      "adrP75": 7040
     },
     {
       "district": "Chaloklum",
       "slug": "chaloklum",
       "bedrooms": 4,
-      "n": 2,
-      "adrMedian": 24157
+      "n": 3,
+      "adrMedian": 8260
+    },
+    {
+      "district": "Chaloklum",
+      "slug": "chaloklum",
+      "bedrooms": 3,
+      "n": 7,
+      "adrMedian": 11123,
+      "adrP25": 9100,
+      "adrP75": 16520
     },
     {
       "district": "Mae Haad",
       "slug": "mae-haad",
-      "bedrooms": 1,
-      "n": 18,
-      "adrMedian": 2750,
-      "adrP25": 1800,
-      "adrP75": 4845
+      "bedrooms": 2,
+      "n": 12,
+      "adrMedian": 5722,
+      "adrP25": 4500,
+      "adrP75": 7648
+    },
+    {
+      "district": "Chaloklum",
+      "slug": "chaloklum",
+      "bedrooms": 0,
+      "n": 6,
+      "adrMedian": 1625,
+      "adrP25": 820,
+      "adrP75": 3308
     },
     {
       "district": "Chaloklum",
       "slug": "chaloklum",
       "bedrooms": 5,
       "n": 2,
-      "adrMedian": 9833
+      "adrMedian": 9926
     },
     {
-      "district": "Thong Nai Pan Noi",
-      "slug": "thong-nai-pan-noi",
-      "bedrooms": 1,
-      "n": 6,
-      "adrMedian": 4301,
-      "adrP25": 2400,
-      "adrP75": 6950
+      "district": "Thong Nai Pan",
+      "slug": "thong-nai-pan",
+      "bedrooms": 2,
+      "n": 8,
+      "adrMedian": 3803,
+      "adrP25": 3430,
+      "adrP75": 4969
     },
     {
       "district": "Bottle Beach",
       "slug": "bottle-beach",
       "bedrooms": 2,
       "n": 3,
-      "adrMedian": 3385
+      "adrMedian": 4275
     },
     {
-      "district": "Thong Nai Pan",
-      "slug": "thong-nai-pan",
+      "district": "Thong Nai Pan Noi",
+      "slug": "thong-nai-pan-noi",
       "bedrooms": 1,
-      "n": 18,
-      "adrMedian": 2970,
-      "adrP25": 1500,
-      "adrP75": 3678
+      "n": 7,
+      "adrMedian": 4535,
+      "adrP25": 2600,
+      "adrP75": 5921
     },
     {
       "district": "Thong Nai Pan Noi",
       "slug": "thong-nai-pan-noi",
       "bedrooms": 2,
-      "n": 6,
-      "adrMedian": 4243,
-      "adrP25": 2930,
-      "adrP75": 9039
-    },
-    {
-      "district": "Thong Nai Pan Noi",
-      "slug": "thong-nai-pan-noi",
-      "bedrooms": 3,
-      "n": 2,
-      "adrMedian": 7592
-    },
-    {
-      "district": "Bottle Beach",
-      "slug": "bottle-beach",
-      "bedrooms": 1,
-      "n": 13,
-      "adrMedian": 5000,
-      "adrP25": 2200,
-      "adrP75": 8000
+      "n": 5,
+      "adrMedian": 5592,
+      "adrP25": 3249,
+      "adrP75": 8909
     },
     {
       "district": "Thong Nai Pan",
       "slug": "thong-nai-pan",
       "bedrooms": 3,
       "n": 2,
-      "adrMedian": 6512
+      "adrMedian": 6622
+    },
+    {
+      "district": "Bottle Beach",
+      "slug": "bottle-beach",
+      "bedrooms": 1,
+      "n": 8,
+      "adrMedian": 2073,
+      "adrP25": 1830,
+      "adrP75": 2200
+    },
+    {
+      "district": "Thong Nai Pan Noi",
+      "slug": "thong-nai-pan-noi",
+      "bedrooms": 3,
+      "n": 2,
+      "adrMedian": 9000
+    },
+    {
+      "district": "Mae Haad",
+      "slug": "mae-haad",
+      "bedrooms": 1,
+      "n": 19,
+      "adrMedian": 3500,
+      "adrP25": 2039,
+      "adrP75": 5500
     },
     {
       "district": "Mae Haad",
       "slug": "mae-haad",
       "bedrooms": 3,
-      "n": 7,
-      "adrMedian": 8213,
-      "adrP25": 5300,
-      "adrP75": 14994
+      "n": 6,
+      "adrMedian": 8501,
+      "adrP25": 5933,
+      "adrP75": 13926
     },
     {
       "district": "Mae Haad",
       "slug": "mae-haad",
       "bedrooms": 0,
-      "n": 5,
-      "adrMedian": 1728,
-      "adrP25": 1469,
-      "adrP75": 2100
+      "n": 4,
+      "adrMedian": 2480
     }
   ],
   "featurePremiums": [
     {
       "key": "private_pool",
       "label": "Private pool",
-      "premiumPct": 142,
-      "adrWith": 6400,
-      "adrWithout": 2650,
-      "nWith": 374,
-      "nWithout": 1829
+      "premiumPct": 144,
+      "adrWith": 6958,
+      "adrWithout": 2850,
+      "nWith": 320,
+      "nWithout": 1755
     },
     {
       "key": "pool",
       "label": "Any pool",
-      "premiumPct": 127,
-      "adrWith": 5100,
-      "adrWithout": 2252,
-      "nWith": 1002,
-      "nWithout": 1201
+      "premiumPct": 108,
+      "adrWith": 5022,
+      "adrWithout": 2419,
+      "nWith": 973,
+      "nWithout": 1102
     },
     {
       "key": "sea_view",
       "label": "Sea view",
       "premiumPct": 66,
-      "adrWith": 4616,
-      "adrWithout": 2785,
-      "nWith": 440,
-      "nWithout": 1763
+      "adrWith": 4775,
+      "adrWithout": 2870,
+      "nWith": 505,
+      "nWithout": 1570
     },
     {
       "key": "beachfront",
       "label": "Beachfront",
-      "premiumPct": 60,
-      "adrWith": 4500,
-      "adrWithout": 2813,
-      "nWith": 377,
-      "nWithout": 1826
+      "premiumPct": 59,
+      "adrWith": 4606,
+      "adrWithout": 2900,
+      "nWith": 358,
+      "nWithout": 1717
     },
     {
       "key": "luxury",
       "label": "Luxury positioning",
-      "premiumPct": 170,
-      "adrWith": 8000,
-      "adrWithout": 2962,
-      "nWith": 87,
-      "nWithout": 2116
+      "premiumPct": 150,
+      "adrWith": 7500,
+      "adrWithout": 3000,
+      "nWith": 91,
+      "nWithout": 1984
     }
   ],
   "capex": {
@@ -1398,7 +1384,6 @@
   },
   "seasonal": {
     "dates": [
-      "2026-07-01",
       "2026-07-15",
       "2026-07-16",
       "2026-07-19",
@@ -1423,10 +1408,10 @@
       "2026-11-09",
       "2026-11-16",
       "2026-11-23",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-07"
     ],
     "overall": [
-      3206,
       3344,
       3164,
       3320,
@@ -1451,11 +1436,11 @@
       2536,
       2721,
       3090,
-      3069
+      3069,
+      3100
     ],
     "districts": {
       "Coconut lane area": [
-        6756,
         7334,
         6001,
         6071,
@@ -1480,38 +1465,10 @@
         4606,
         5140,
         7000,
-        7000
-      ],
-      "Bottle Beach": [
-        2750,
-        2511,
-        2511,
-        2511,
-        2511,
-        2511,
-        2511,
-        2765,
-        2765,
-        2630,
-        5706,
-        5706,
-        5706,
-        5706,
-        5706,
-        5000,
-        5000,
-        5000,
-        5000,
-        5000,
-        5000,
-        5000,
-        5000,
-        5500,
-        2690,
-        5500
+        7000,
+        7260
       ],
       "Thong Nai Pan Noi": [
-        7075,
         6632,
         6632,
         6632,
@@ -1536,10 +1493,10 @@
         2931,
         2987,
         4445,
-        5381
+        5381,
+        5756
       ],
       "Haad Salad": [
-        8147,
         8273,
         5726,
         5951,
@@ -1564,38 +1521,10 @@
         4922,
         5333,
         5445,
-        4970
-      ],
-      "Then Sadet": [
-        6200,
-        5753,
-        6272,
-        6272,
-        6272,
-        6272,
-        6272,
-        6272,
-        4710,
-        4710,
-        4355,
-        4710,
-        4710,
-        4710,
-        4710,
-        5753,
-        5753,
-        5232,
-        5232,
-        5753,
-        5753,
-        5753,
-        5753,
-        5753,
-        4475,
-        4710
+        4970,
+        5117
       ],
       "Ban Nok": [
-        3829,
         3710,
         3023,
         3335,
@@ -1620,7 +1549,64 @@
         3030,
         3500,
         4750,
-        3664
+        3664,
+        4000
+      ],
+      "Then Sadet": [
+        5753,
+        6272,
+        6272,
+        6272,
+        6272,
+        6272,
+        6272,
+        4710,
+        4710,
+        4355,
+        4710,
+        4710,
+        4710,
+        4710,
+        5753,
+        5753,
+        5232,
+        5232,
+        5753,
+        5753,
+        5753,
+        5753,
+        5753,
+        4475,
+        4710,
+        3950
+      ],
+      "Thong Nai Pan": [
+        3747,
+        3753,
+        3746,
+        3819,
+        3815,
+        3813,
+        3994,
+        3678,
+        3876,
+        3688,
+        3600,
+        3560,
+        3560,
+        3560,
+        3265,
+        3300,
+        3300,
+        3490,
+        3445,
+        3466,
+        3300,
+        3431,
+        3416,
+        3715,
+        3628,
+        3815
       ]
     },
     "points": 26
@@ -1641,20 +1627,20 @@
       "Dec"
     ],
     "index": [
-      99.0,
       100.0,
-      89.2,
-      74.2,
-      67.0,
-      64.9,
-      80.9,
+      97.6,
+      90.2,
+      74.6,
+      67.8,
+      66.3,
+      81.5,
       100.0,
-      77.8,
-      69.1,
-      78.4,
-      90.7
+      78.0,
+      69.3,
+      82.0,
+      90.2
     ],
-    "peakMonth": "Feb",
+    "peakMonth": "Jan",
     "lowMonth": "Jun",
     "keywords": [
       "Koh Phangan",
@@ -1662,7 +1648,7 @@
       "Koh Phangan rental"
     ],
     "source": "Google Trends (5y avg, worldwide)",
-    "asOf": "2026-11-30"
+    "asOf": "2026-12-07"
   },
   "crossCheck": null
 }
