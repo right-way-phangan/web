@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "range": "28d",
   "totals": {
-    "clicks": 99,
-    "impressions": 9324,
-    "ctr": 0.0106,
-    "position": 13.2
+    "clicks": 91,
+    "impressions": 8934,
+    "ctr": 0.0102,
+    "position": 13.5
   },
   "queries": [
     {
@@ -17,17 +17,24 @@
     },
     {
       "clicks": 1,
+      "impressions": 1,
+      "ctr": 1.0,
+      "position": 20.0,
+      "query": "bridge to koh samui"
+    },
+    {
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1.0,
+      "position": 26.0,
+      "query": "fairfax academy thailand"
+    },
+    {
+      "clicks": 1,
       "impressions": 4,
       "ctr": 0.25,
       "position": 5.8,
       "query": "https://landsmaps.dol.go.th/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 6,
-      "ctr": 0.1667,
-      "position": 3.5,
-      "query": "right way"
     },
     {
       "clicks": 1,
@@ -51,24 +58,17 @@
       "query": "да"
     },
     {
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1.0,
-      "position": 9.0,
-      "query": "คอนโด"
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 22.0,
+      "query": "1402"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 71.0,
-      "query": "20 feet wide road"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 23.0,
+      "position": 32.0,
       "query": "205.ccc"
     },
     {
@@ -80,16 +80,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 15.0,
+      "position": 45.0,
+      "query": "30 year lease"
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0.0,
+      "position": 19.5,
       "query": "30 year lease thailand"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 12,
       "ctr": 0.0,
-      "position": 13.2,
+      "position": 11.6,
       "query": "30-year lease vs buying property in koh phangan"
     },
     {
@@ -101,17 +108,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 10.5,
-      "query": "40 million baht"
-    },
-    {
-      "clicks": 0,
       "impressions": 3,
       "ctr": 0.0,
       "position": 6.7,
       "query": "49/51 คือ"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 23.0,
+      "query": "90 day report"
     },
     {
       "clicks": 0,
@@ -138,8 +145,22 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 42.0,
-      "query": "agence immobiliere koh phangan"
+      "position": 15.0,
+      "query": "air bnb"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 3.0,
+      "query": "air bnb in thailand"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 10.0,
+      "query": "airbnb"
     },
     {
       "clicks": 0,
@@ -157,16 +178,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0.0,
-      "position": 18.7,
+      "position": 36.6,
       "query": "amity treaty"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 12.5,
+      "position": 30.3,
       "query": "amity treaty company thailand"
     },
     {
@@ -178,10 +199,45 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 34.0,
+      "position": 31.3,
       "query": "amity treaty thailand usa"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "query": "are airbnbs legal in thailand"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 12.0,
+      "query": "are there any airbnb options available in thailand?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 17.0,
+      "query": "are there any airbnbs available for lodging in thailand?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 21.0,
+      "query": "are there any vacation rentals available in bangkok?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 21.0,
+      "query": "are there houses available for lodging in thailand?"
     },
     {
       "clicks": 0,
@@ -206,44 +262,51 @@
     },
     {
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 23,
       "ctr": 0.0,
-      "position": 7.5,
+      "position": 7.6,
       "query": "baan nai suan koh phangan"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 4.7,
+      "position": 39.0,
+      "query": "baan tai koh phangan"
+    },
+    {
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0.0,
+      "position": 4.8,
       "query": "ban nai suan"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 21,
       "ctr": 0.0,
-      "position": 6.8,
+      "position": 6.3,
       "query": "ban nai suan koh phangan"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
       "position": 27.0,
       "query": "ban tai beach koh phangan"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 20,
       "ctr": 0.0,
-      "position": 13.9,
+      "position": 16.8,
       "query": "ban tai koh phangan"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 12.5,
+      "position": 13.3,
       "query": "ban thai koh phangan"
     },
     {
@@ -269,23 +332,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 1.0,
-      "query": "both please"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 35.0,
-      "query": "building permits koh phangan"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0.0,
-      "position": 9.2,
+      "position": 8.9,
       "query": "business security act"
     },
     {
@@ -294,13 +343,6 @@
       "ctr": 0.0,
       "position": 7.0,
       "query": "business security act thailand"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 33.0,
-      "query": "buy property in thailand with crypto"
     },
     {
       "clicks": 0,
@@ -325,16 +367,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 6.7,
+      "position": 8.0,
+      "query": "calling from thailand"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 8.5,
       "query": "can americans own property in thailand under the treaty of amity?"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 35.2,
+      "position": 31.5,
       "query": "can foreigners buy property in koh phangan"
     },
     {
@@ -367,30 +416,37 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 11.7,
-      "query": "chaloklum fishing village"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 18.0,
-      "query": "chaloklum koh phangan"
+      "position": 45.0,
+      "query": "chaloklum bay resort"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 6.0,
+      "position": 13.0,
+      "query": "chaloklum fishing village"
+    },
+    {
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 27.5,
+      "query": "chaloklum koh phangan"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 16.5,
       "query": "chaloklum village"
     },
     {
       "clicks": 0,
-      "impressions": 146,
+      "impressions": 115,
       "ctr": 0.0,
-      "position": 50.1,
+      "position": 51.8,
       "query": "condo juristic person"
     },
     {
@@ -409,9 +465,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 25.5,
+      "position": 26.2,
       "query": "construction law in thailand"
     },
     {
@@ -423,24 +479,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 9.2,
-      "query": "d value"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 10.0,
-      "query": "d value ที่ดิน"
-    },
-    {
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 9.7,
-      "query": "d-value"
+      "position": 4.0,
+      "query": "damrongtham"
     },
     {
       "clicks": 0,
@@ -460,15 +502,8 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 5.0,
-      "query": "division of international property in divorce"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 13.0,
-      "query": "do thai shareholders now have to prove where their investment money came from?"
+      "position": 7.0,
+      "query": "does thailand have airbnb"
     },
     {
       "clicks": 0,
@@ -479,24 +514,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 36.0,
-      "query": "dolwms.dol.go"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 37.3,
-      "query": "double taxation agreement คือ"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 31.0,
-      "query": "dta"
+      "position": 76.0,
+      "query": "due diligence for branded residence purchase"
     },
     {
       "clicks": 0,
@@ -528,6 +549,20 @@
     },
     {
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 8.0,
+      "query": "expropriate"
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0.0,
+      "position": 41.0,
+      "query": "expropriation"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
       "position": 85.0,
@@ -542,16 +577,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 150,
+      "impressions": 148,
       "ctr": 0.0,
-      "position": 46.8,
+      "position": 47.5,
       "query": "fet thailand"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 30.5,
+      "position": 24.0,
+      "query": "fetch gis property search"
+    },
+    {
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0.0,
+      "position": 48.7,
       "query": "finding a property for a golden visa or ltr scheme in thailand"
     },
     {
@@ -584,9 +626,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 51.7,
+      "position": 47.0,
       "query": "foreign exchange transaction form"
     },
     {
@@ -595,13 +637,6 @@
       "ctr": 0.0,
       "position": 27.0,
       "query": "free property records"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 25.7,
-      "query": "freehold condo thailand"
     },
     {
       "clicks": 0,
@@ -633,23 +668,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 18.8,
+      "position": 21.3,
       "query": "guide to koh phangans rental market"
     },
     {
       "clicks": 0,
       "impressions": 58,
       "ctr": 0.0,
-      "position": 17.2,
+      "position": 18.6,
       "query": "haad yao"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 11,
       "ctr": 0.0,
-      "position": 20.2,
+      "position": 19.8,
       "query": "haad yao beach"
     },
     {
@@ -672,379 +707,323 @@
       "ctr": 0.0,
       "position": 27.0,
       "query": "haad yao beach thailand"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 18.0,
-      "query": "haad yao east"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0.0,
-      "position": 20.6,
-      "query": "haad yao koh phangan"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 27.5,
-      "query": "haad yao thailand"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 17.0,
-      "query": "had yao"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 55.0,
-      "query": "hin kong"
     }
   ],
   "pages": [
     {
       "clicks": 4,
-      "impressions": 49,
-      "ctr": 0.0816,
-      "position": 18.8,
-      "page": "https://rightwaygroup.co/"
-    },
-    {
-      "clicks": 4,
-      "impressions": 123,
-      "ctr": 0.0325,
-      "position": 5.2,
-      "page": "https://rightwaygroup.co/th/knowledge/building-permit-validity-renewal-transfer-heirs-thailand"
-    },
-    {
-      "clicks": 3,
-      "impressions": 127,
-      "ctr": 0.0236,
-      "position": 8.5,
-      "page": "https://rightwaygroup.co/knowledge/landsmaps-online-title-deed-verification-thailand"
-    },
-    {
-      "clicks": 3,
-      "impressions": 117,
-      "ctr": 0.0256,
-      "position": 6.4,
+      "impressions": 134,
+      "ctr": 0.0299,
+      "position": 6.1,
       "page": "https://rightwaygroup.co/knowledge/minors-thai-land-parent-court-permission-section-1574"
     },
     {
       "clicks": 3,
-      "impressions": 93,
-      "ctr": 0.0323,
-      "position": 5.6,
-      "page": "https://rightwaygroup.co/knowledge/neighboring-properties-law-nuisance-drainage-thailand"
+      "impressions": 134,
+      "ctr": 0.0224,
+      "position": 11.5,
+      "page": "https://rightwaygroup.co/districts/sri-thanu"
     },
     {
       "clicks": 3,
-      "impressions": 78,
-      "ctr": 0.0385,
-      "position": 7.4,
+      "impressions": 138,
+      "ctr": 0.0217,
+      "position": 8.4,
+      "page": "https://rightwaygroup.co/knowledge/landsmaps-online-title-deed-verification-thailand"
+    },
+    {
+      "clicks": 3,
+      "impressions": 68,
+      "ctr": 0.0441,
+      "position": 7.3,
       "page": "https://rightwaygroup.co/th/knowledge/avani-kaia-hotel-brands-koh-phangan-2026"
     },
     {
       "clicks": 3,
-      "impressions": 39,
-      "ctr": 0.0769,
-      "position": 6.4,
-      "page": "https://rightwaygroup.co/th/knowledge/condo-juristic-person-committee-governance-thailand"
+      "impressions": 16,
+      "ctr": 0.1875,
+      "position": 7.5,
+      "page": "https://rightwaygroup.co/th/knowledge/renewing-30-year-lease-risks"
     },
     {
       "clicks": 3,
-      "impressions": 6,
-      "ctr": 0.5,
-      "position": 3.7,
-      "page": "https://rightwaygroup.co/th/knowledge/koh-samui-phangan-raid-leases-nominee-scrutiny-2026"
-    },
-    {
-      "clicks": 3,
-      "impressions": 19,
-      "ctr": 0.1579,
-      "position": 5.7,
+      "impressions": 16,
+      "ctr": 0.1875,
+      "position": 5.1,
       "page": "https://rightwaygroup.co/th/knowledge/thb-3-million-investment-visa-non-immigrant-b-2026"
     },
     {
       "clicks": 2,
-      "impressions": 51,
-      "ctr": 0.0392,
-      "position": 5.2,
-      "page": "https://rightwaygroup.co/knowledge/koh-phangan-power-supply-undersea-cable-outage-risk-villa-buyers"
+      "impressions": 41,
+      "ctr": 0.0488,
+      "position": 21.2,
+      "page": "https://rightwaygroup.co/"
     },
     {
       "clicks": 2,
-      "impressions": 313,
-      "ctr": 0.0064,
-      "position": 7.3,
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 3.8,
+      "page": "https://rightwaygroup.co/knowledge/damrongtham-center-land-property-complaints-thailand"
+    },
+    {
+      "clicks": 2,
+      "impressions": 92,
+      "ctr": 0.0217,
+      "position": 5.6,
+      "page": "https://rightwaygroup.co/knowledge/neighboring-properties-law-nuisance-drainage-thailand"
+    },
+    {
+      "clicks": 2,
+      "impressions": 271,
+      "ctr": 0.0074,
+      "position": 7.7,
       "page": "https://rightwaygroup.co/knowledge/non-resident-baht-account-nrba-property-thailand"
     },
     {
       "clicks": 2,
-      "impressions": 30,
-      "ctr": 0.0667,
-      "position": 9.7,
+      "impressions": 29,
+      "ctr": 0.069,
+      "position": 11.0,
       "page": "https://rightwaygroup.co/knowledge/payment-default-demand-notice-ccc-203-205-property-contracts-thailand"
     },
     {
       "clicks": 2,
-      "impressions": 8,
-      "ctr": 0.25,
-      "position": 4.4,
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 6.0,
       "page": "https://rightwaygroup.co/knowledge/pdpa-personal-data-protection-villa-rental-thailand"
     },
     {
       "clicks": 2,
-      "impressions": 161,
-      "ctr": 0.0124,
-      "position": 6.0,
-      "page": "https://rightwaygroup.co/knowledge/thailand-99-year-leasehold-bill-status"
+      "impressions": 29,
+      "ctr": 0.069,
+      "position": 6.1,
+      "page": "https://rightwaygroup.co/knowledge/samui-sea-bridge-expressway-phangan-tao-demand"
     },
     {
       "clicks": 2,
-      "impressions": 135,
-      "ctr": 0.0148,
-      "position": 6.5,
+      "impressions": 139,
+      "ctr": 0.0144,
+      "position": 5.9,
       "page": "https://rightwaygroup.co/knowledge/thb-40-million-investment-land-ownership-route"
     },
     {
       "clicks": 2,
-      "impressions": 50,
-      "ctr": 0.04,
-      "position": 8.5,
+      "impressions": 45,
+      "ctr": 0.0444,
+      "position": 8.6,
       "page": "https://rightwaygroup.co/leasehold"
-    },
-    {
-      "clicks": 2,
-      "impressions": 27,
-      "ctr": 0.0741,
-      "position": 36.7,
-      "page": "https://rightwaygroup.co/projects"
-    },
-    {
-      "clicks": 2,
-      "impressions": 8,
-      "ctr": 0.25,
-      "position": 9.0,
-      "page": "https://rightwaygroup.co/sell"
     },
     {
       "clicks": 2,
       "impressions": 23,
       "ctr": 0.087,
-      "position": 6.1,
+      "position": 38.9,
+      "page": "https://rightwaygroup.co/projects"
+    },
+    {
+      "clicks": 2,
+      "impressions": 22,
+      "ctr": 0.0909,
+      "position": 7.1,
       "page": "https://rightwaygroup.co/th/knowledge/boi-promoted-company-land-ownership-2026"
+    },
+    {
+      "clicks": 2,
+      "impressions": 40,
+      "ctr": 0.05,
+      "position": 6.9,
+      "page": "https://rightwaygroup.co/th/knowledge/condo-juristic-person-committee-governance-thailand"
     },
     {
       "clicks": 2,
       "impressions": 66,
       "ctr": 0.0303,
-      "position": 6.3,
+      "position": 7.3,
       "page": "https://rightwaygroup.co/th/knowledge/foreign-real-estate-agent-restrictions-thailand"
     },
     {
       "clicks": 2,
-      "impressions": 13,
-      "ctr": 0.1538,
+      "impressions": 3,
+      "ctr": 0.6667,
+      "position": 2.0,
+      "page": "https://rightwaygroup.co/th/knowledge/koh-samui-phangan-raid-leases-nominee-scrutiny-2026"
+    },
+    {
+      "clicks": 2,
+      "impressions": 21,
+      "ctr": 0.0952,
       "position": 7.9,
-      "page": "https://rightwaygroup.co/th/knowledge/neighboring-properties-law-nuisance-drainage-thailand"
+      "page": "https://rightwaygroup.co/th/knowledge/mortgage-priority-ranking-thai-title-deed"
     },
     {
       "clicks": 2,
-      "impressions": 13,
-      "ctr": 0.1538,
-      "position": 8.5,
-      "page": "https://rightwaygroup.co/th/knowledge/renewing-30-year-lease-risks"
-    },
-    {
-      "clicks": 2,
-      "impressions": 10,
-      "ctr": 0.2,
-      "position": 11.7,
+      "impressions": 11,
+      "ctr": 0.1818,
+      "position": 11.3,
       "page": "https://rightwaygroup.co/tools/estimate"
     },
     {
+      "clicks": 2,
+      "impressions": 11,
+      "ctr": 0.1818,
+      "position": 9.6,
+      "page": "https://rightwaygroup.co/tools/zoning"
+    },
+    {
       "clicks": 1,
-      "impressions": 69,
-      "ctr": 0.0145,
-      "position": 18.7,
+      "impressions": 87,
+      "ctr": 0.0115,
+      "position": 18.9,
       "page": "https://rightwaygroup.co/blog/sap-ing-sith-thailand"
-    },
-    {
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 23.0,
-      "page": "https://rightwaygroup.co/credits"
-    },
-    {
-      "clicks": 1,
-      "impressions": 114,
-      "ctr": 0.0088,
-      "position": 11.6,
-      "page": "https://rightwaygroup.co/districts/sri-thanu"
     },
     {
       "clicks": 1,
       "impressions": 125,
       "ctr": 0.008,
-      "position": 8.9,
+      "position": 11.1,
       "page": "https://rightwaygroup.co/knowledge/amity-treaty-real-estate-brokerage-property-management-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 68,
-      "ctr": 0.0147,
-      "position": 7.1,
+      "impressions": 55,
+      "ctr": 0.0182,
+      "position": 7.7,
       "page": "https://rightwaygroup.co/knowledge/buying-land-condo-court-auction-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 284,
-      "ctr": 0.0035,
-      "position": 29.2,
+      "impressions": 233,
+      "ctr": 0.0043,
+      "position": 29.4,
       "page": "https://rightwaygroup.co/knowledge/condo-juristic-person-committee-governance-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 20,
-      "ctr": 0.05,
-      "position": 2.9,
-      "page": "https://rightwaygroup.co/knowledge/damrongtham-center-land-property-complaints-thailand"
-    },
-    {
-      "clicks": 1,
-      "impressions": 16,
-      "ctr": 0.0625,
-      "position": 9.2,
-      "page": "https://rightwaygroup.co/knowledge/domestic-worker-labour-law-villa-staff-thailand"
-    },
-    {
-      "clicks": 1,
-      "impressions": 13,
-      "ctr": 0.0769,
-      "position": 5.8,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 6.0,
       "page": "https://rightwaygroup.co/knowledge/flood-drainage-due-diligence-koh-phangan"
     },
     {
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.1429,
-      "position": 5.7,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 6.0,
       "page": "https://rightwaygroup.co/knowledge/illegal-construction-forest-reserve-crackdown-koh-phangan"
     },
     {
       "clicks": 1,
-      "impressions": 115,
-      "ctr": 0.0087,
-      "position": 12.9,
+      "impressions": 129,
+      "ctr": 0.0078,
+      "position": 11.2,
       "page": "https://rightwaygroup.co/knowledge/koh-phangan-building-zones"
     },
     {
       "clicks": 1,
-      "impressions": 26,
-      "ctr": 0.0385,
-      "position": 10.8,
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 5.7,
+      "page": "https://rightwaygroup.co/knowledge/koh-phangan-market-outlook-2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 57,
+      "ctr": 0.0175,
+      "position": 5.5,
+      "page": "https://rightwaygroup.co/knowledge/koh-phangan-power-supply-undersea-cable-outage-risk-villa-buyers"
+    },
+    {
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": 0.0435,
+      "position": 12.0,
       "page": "https://rightwaygroup.co/knowledge/landlocked-land-way-of-necessity-vs-servitude"
     },
     {
       "clicks": 1,
-      "impressions": 67,
-      "ctr": 0.0149,
-      "position": 8.6,
+      "impressions": 66,
+      "ctr": 0.0152,
+      "position": 9.5,
       "page": "https://rightwaygroup.co/knowledge/limitation-periods-property-claims-prescription-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 102,
-      "ctr": 0.0098,
-      "position": 5.4,
+      "impressions": 14,
+      "ctr": 0.0714,
+      "position": 11.6,
+      "page": "https://rightwaygroup.co/knowledge/marriage-equality-act-property-rights-same-sex-couples"
+    },
+    {
+      "clicks": 1,
+      "impressions": 91,
+      "ctr": 0.011,
+      "position": 5.5,
       "page": "https://rightwaygroup.co/knowledge/penalty-clauses-liquidated-damages-property-contracts-ccc-379-385-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 37,
-      "ctr": 0.027,
-      "position": 7.4,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 8.4,
+      "page": "https://rightwaygroup.co/knowledge/samui-model-hillside-enforcement-koh-phangan"
+    },
+    {
+      "clicks": 1,
+      "impressions": 32,
+      "ctr": 0.0312,
+      "position": 7.5,
       "page": "https://rightwaygroup.co/knowledge/seller-developer-bankruptcy-rehabilitation-property-buyer-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 65,
-      "ctr": 0.0154,
-      "position": 9.7,
+      "impressions": 58,
+      "ctr": 0.0172,
+      "position": 10.6,
       "page": "https://rightwaygroup.co/knowledge/thai-reit-indirect-real-estate-investment"
+    },
+    {
+      "clicks": 1,
+      "impressions": 135,
+      "ctr": 0.0074,
+      "position": 6.5,
+      "page": "https://rightwaygroup.co/knowledge/thailand-99-year-leasehold-bill-status"
     },
     {
       "clicks": 1,
       "impressions": 5,
       "ctr": 0.2,
-      "position": 19.6,
+      "position": 21.0,
       "page": "https://rightwaygroup.co/object/RW-0516"
     },
     {
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 4.6,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 3.6,
+      "page": "https://rightwaygroup.co/projects/skyline-villas"
+    },
+    {
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.0833,
+      "position": 4.9,
       "page": "https://rightwaygroup.co/ru/districts/ban-nai-suan"
     },
     {
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.1429,
-      "position": 8.9,
-      "page": "https://rightwaygroup.co/ru/districts/chaloklum"
-    },
-    {
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1.0,
-      "position": 16.0,
-      "page": "https://rightwaygroup.co/ru/knowledge/closing-a-thai-villa-holding-company-liquidation-land"
-    },
-    {
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1.0,
-      "position": 4.0,
-      "page": "https://rightwaygroup.co/ru/knowledge/condo-juristic-person-committee-governance-thailand"
-    },
-    {
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 3.0,
-      "page": "https://rightwaygroup.co/ru/knowledge/dividends-from-thai-villa-holding-company-rules-tax"
-    },
-    {
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 2.8,
-      "page": "https://rightwaygroup.co/ru/knowledge/gift-of-land-ccc-formality-revocation-thailand"
+      "impressions": 11,
+      "ctr": 0.0909,
+      "position": 6.2,
+      "page": "https://rightwaygroup.co/ru/knowledge/pdpa-personal-data-protection-villa-rental-thailand"
     },
     {
       "clicks": 1,
       "impressions": 10,
       "ctr": 0.1,
-      "position": 4.5,
-      "page": "https://rightwaygroup.co/ru/knowledge/pdpa-personal-data-protection-villa-rental-thailand"
-    },
-    {
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 13.5,
-      "page": "https://rightwaygroup.co/th/knowledge/buyer-remedies-seller-refuses-transfer-court-judgment-thailand"
+      "position": 9.0,
+      "page": "https://rightwaygroup.co/sell"
     },
     {
       "clicks": 1,
@@ -1055,121 +1034,121 @@
     },
     {
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 7.8,
+      "impressions": 22,
+      "ctr": 0.0455,
+      "position": 6.7,
+      "page": "https://rightwaygroup.co/th/knowledge/dbd-order-2-2569-consolidated-rules-2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.1667,
+      "position": 6.3,
       "page": "https://rightwaygroup.co/th/knowledge/dbd-source-of-funds-orders-company-registration-2026"
     },
     {
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333,
-      "position": 7.0,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5.5,
       "page": "https://rightwaygroup.co/th/knowledge/freehold-condo-vs-leasehold-villa"
     },
     {
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 5.8,
+      "impressions": 60,
+      "ctr": 0.0167,
+      "position": 8.7,
+      "page": "https://rightwaygroup.co/th/knowledge/healthcare-schools-koh-phangan-families"
+    },
+    {
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5.0,
       "page": "https://rightwaygroup.co/th/knowledge/hillside-slope-building-limits-koh-phangan"
     },
     {
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 11.2,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 13.5,
       "page": "https://rightwaygroup.co/th/knowledge/land-building-tax-arrears-seizure-auction-thailand"
     },
     {
       "clicks": 1,
       "impressions": 9,
       "ctr": 0.1111,
-      "position": 2.9,
+      "position": 3.7,
       "page": "https://rightwaygroup.co/th/knowledge/land-code-section-58-ter-chanote-upgrade-aerial-photo"
     },
     {
       "clicks": 1,
-      "impressions": 114,
-      "ctr": 0.0088,
-      "position": 10.2,
+      "impressions": 78,
+      "ctr": 0.0128,
+      "position": 10.7,
       "page": "https://rightwaygroup.co/th/knowledge/land-code-section-69-bis-boundary-resurvey"
     },
     {
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 0.0357,
-      "position": 3.2,
+      "impressions": 22,
+      "ctr": 0.0455,
+      "position": 4.0,
       "page": "https://rightwaygroup.co/th/knowledge/land-code-section-95-nationality-change-land-disposal"
     },
     {
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 1.0,
-      "position": 4.0,
-      "page": "https://rightwaygroup.co/th/knowledge/land-office-source-of-funds-checks-2026"
-    },
-    {
-      "clicks": 1,
-      "impressions": 15,
-      "ctr": 0.0667,
-      "position": 7.7,
-      "page": "https://rightwaygroup.co/th/knowledge/mortgage-priority-ranking-thai-title-deed"
-    },
-    {
-      "clicks": 1,
-      "impressions": 132,
-      "ctr": 0.0076,
-      "position": 7.2,
+      "impressions": 115,
+      "ctr": 0.0087,
+      "position": 7.5,
       "page": "https://rightwaygroup.co/th/knowledge/non-resident-baht-account-nrba-property-thailand"
     },
     {
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111,
-      "position": 5.3,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 5.2,
       "page": "https://rightwaygroup.co/th/knowledge/price-per-area-benchmark-2026-thong-sala-sri-thanu-haad-yao"
     },
     {
       "clicks": 1,
-      "impressions": 26,
-      "ctr": 0.0385,
-      "position": 4.8,
+      "impressions": 33,
+      "ctr": 0.0303,
+      "position": 6.2,
+      "page": "https://rightwaygroup.co/th/knowledge/real-estate-broker-commission-when-owed-ccc-sections-845-848-thailand"
+    },
+    {
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 5.2,
+      "page": "https://rightwaygroup.co/th/knowledge/renting-out-villa-foreign-business-act-license"
+    },
+    {
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 2.4,
       "page": "https://rightwaygroup.co/th/knowledge/repatriating-sale-proceeds-exchange-control-act"
     },
     {
       "clicks": 1,
-      "impressions": 117,
-      "ctr": 0.0085,
-      "position": 7.4,
+      "impressions": 109,
+      "ctr": 0.0092,
+      "position": 8.1,
       "page": "https://rightwaygroup.co/th/knowledge/specific-business-tax-five-year-exemption-clock"
     },
     {
       "clicks": 1,
-      "impressions": 45,
-      "ctr": 0.0222,
-      "position": 5.7,
-      "page": "https://rightwaygroup.co/th/knowledge/thai-company-for-property-49-51"
-    },
-    {
-      "clicks": 1,
-      "impressions": 55,
-      "ctr": 0.0182,
-      "position": 7.8,
+      "impressions": 46,
+      "ctr": 0.0217,
+      "position": 7.6,
       "page": "https://rightwaygroup.co/th/knowledge/town-planning-act-comprehensive-plan-koh-phangan"
-    },
-    {
-      "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111,
-      "position": 11.1,
-      "page": "https://rightwaygroup.co/tools/zoning"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0.0,
-      "position": 7.5,
+      "position": 8.0,
       "page": "https://rightwaygroup.co/about"
     },
     {
@@ -1181,9 +1160,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 94,
+      "impressions": 90,
       "ctr": 0.0,
-      "position": 13.4,
+      "position": 14.4,
       "page": "https://rightwaygroup.co/blog/building-on-koh-phangan-what-to-check-before-buying-land"
     },
     {
@@ -1195,93 +1174,100 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 2.0,
+      "position": 3.0,
       "page": "https://rightwaygroup.co/blog/cost-of-buying-koh-phangan-beyond-the-asking-price"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 6.0,
+      "position": 9.0,
       "page": "https://rightwaygroup.co/blog/full-moon-party-and-buying-koh-phangan"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 15,
       "ctr": 0.0,
-      "position": 2.0,
+      "position": 7.1,
       "page": "https://rightwaygroup.co/blog/leasehold-koh-phangan-how-it-actually-works"
     },
     {
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 51,
       "ctr": 0.0,
-      "position": 12.2,
+      "position": 13.1,
       "page": "https://rightwaygroup.co/blog/realistic-rental-yield-koh-phangan"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 12.9,
+      "position": 12.4,
       "page": "https://rightwaygroup.co/blog/sea-view-vs-beachfront-koh-phangan"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 5.5,
+      "position": 7.2,
       "page": "https://rightwaygroup.co/blog/water-electricity-internet-koh-phangan-plot"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 5.7,
+      "position": 6.8,
       "page": "https://rightwaygroup.co/blog/what-a-villa-earns-on-phangan"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 29.8,
+      "position": 23.9,
       "page": "https://rightwaygroup.co/blog/where-to-buy-koh-phangan-choosing-your-area"
     },
     {
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 37,
       "ctr": 0.0,
-      "position": 40.8,
+      "position": 36.3,
       "page": "https://rightwaygroup.co/calculator"
     },
     {
       "clicks": 0,
       "impressions": 19,
       "ctr": 0.0,
-      "position": 13.1,
+      "position": 13.2,
       "page": "https://rightwaygroup.co/contact"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 38.9,
+      "position": 26.0,
+      "page": "https://rightwaygroup.co/credits"
+    },
+    {
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0.0,
+      "position": 43.1,
       "page": "https://rightwaygroup.co/developers"
     },
     {
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 26,
       "ctr": 0.0,
-      "position": 14.9,
+      "position": 11.5,
       "page": "https://rightwaygroup.co/developers/arqa-development"
     },
     {
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 60,
       "ctr": 0.0,
-      "position": 12.6,
+      "position": 12.8,
       "page": "https://rightwaygroup.co/districts"
     },
     {
@@ -1293,31 +1279,45 @@
     },
     {
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 80,
       "ctr": 0.0,
-      "position": 5.3,
+      "position": 5.7,
       "page": "https://rightwaygroup.co/districts/ban-nai-suan"
     },
     {
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 56,
       "ctr": 0.0,
-      "position": 14.0,
+      "position": 16.4,
       "page": "https://rightwaygroup.co/districts/ban-tai"
     },
     {
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 41,
       "ctr": 0.0,
-      "position": 15.1,
+      "position": 17.9,
       "page": "https://rightwaygroup.co/districts/chaloklum"
     },
     {
       "clicks": 0,
-      "impressions": 90,
+      "impressions": 105,
       "ctr": 0.0,
-      "position": 18.0,
+      "position": 19.2,
       "page": "https://rightwaygroup.co/districts/haad-yao"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "page": "https://rightwaygroup.co/districts/haad-yuan-tien"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "page": "https://rightwaygroup.co/districts/hin-kong"
     },
     {
       "clicks": 0,
@@ -1328,79 +1328,79 @@
     },
     {
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 34,
       "ctr": 0.0,
-      "position": 10.0,
+      "position": 9.6,
       "page": "https://rightwaygroup.co/districts/thong-sala"
     },
     {
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 40,
       "ctr": 0.0,
-      "position": 52.3,
+      "position": 68.4,
       "page": "https://rightwaygroup.co/due-diligence"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0.0,
-      "position": 45.2,
+      "position": 45.8,
       "page": "https://rightwaygroup.co/estates"
     },
     {
       "clicks": 0,
-      "impressions": 97,
+      "impressions": 153,
       "ctr": 0.0,
-      "position": 22.3,
+      "position": 16.6,
       "page": "https://rightwaygroup.co/faq"
     },
     {
       "clicks": 0,
-      "impressions": 266,
+      "impressions": 228,
       "ctr": 0.0,
-      "position": 12.1,
+      "position": 11.9,
       "page": "https://rightwaygroup.co/insights"
     },
     {
       "clicks": 0,
-      "impressions": 126,
+      "impressions": 184,
       "ctr": 0.0,
-      "position": 20.6,
+      "position": 16.6,
       "page": "https://rightwaygroup.co/knowledge"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 19.0,
+      "position": 8.0,
       "page": "https://rightwaygroup.co/knowledge/21-agency-anti-nominee-mou-2026"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 5.0,
+      "position": 7.0,
       "page": "https://rightwaygroup.co/knowledge/accession-building-on-anothers-land-thailand"
     },
     {
       "clicks": 0,
-      "impressions": 60,
+      "impressions": 63,
       "ctr": 0.0,
-      "position": 7.3,
+      "position": 8.2,
       "page": "https://rightwaygroup.co/knowledge/adverse-possession-squatters-vacant-land-koh-phangan"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 9.5,
+      "position": 3.0,
       "page": "https://rightwaygroup.co/knowledge/after-rescission-restoring-parties-damages-ccc-389-392-property-contracts-thailand"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 5.7,
+      "position": 9.0,
       "page": "https://rightwaygroup.co/knowledge/alluvion-foreshore-land-ownership-thailand"
     },
     {
